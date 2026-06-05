@@ -1,0 +1,11 @@
+# # SeoSerpCompetitor
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**domain** | **string** |  |
+**best_rank** | **int** |  | [optional]
+**result_count** | **int** |  |
+
+[[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)
